@@ -27,7 +27,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/24-01016qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1003",
@@ -62,7 +62,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01003qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1017",
@@ -132,7 +132,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01017qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1103",
@@ -151,7 +151,7 @@
   "meritsBriefs": [],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01103qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1131",
@@ -167,10 +167,16 @@
   "outcome": null,
   "judgmentText": null,
   "opinionUrl": null,
-  "meritsBriefs": [],
+  "meritsBriefs": [
+   {
+    "date": "2026-11-16",
+    "kind": "Petitioner's brief",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-1131/432899/20261116170130711_25-1131BriefForPetitioner.pdf"
+   }
+  ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01131qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1223",
@@ -191,11 +197,16 @@
     "date": "2026-09-16",
     "kind": "Petitioner's brief",
     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1223/424570/20260916160100464_25-1223%20-%20Montoya%20Palacios%20v.%20Liggins%20-%20Brief%20for%20Petitioner.pdf"
+   },
+   {
+    "date": "2026-11-19",
+    "kind": "Respondent's brief",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-1223/433357/20261119181014397_25-1223bsUnitedStates.pdf"
    }
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01223qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1311",
@@ -216,11 +227,16 @@
     "date": "2026-09-14",
     "kind": "Petitioner's brief",
     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/424150/20260914154510009_2026-09-14%20No.%2025-1311%20Apple-Epic%20Merits%20Opening%20Brief.pdf"
+   },
+   {
+    "date": "2026-11-13",
+    "kind": "Respondent's brief",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/432659/20261119164224177_25-1311%20CorrectedRespBrf.pdf"
    }
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01311qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1343",
@@ -239,7 +255,7 @@
   "meritsBriefs": [],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01343qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-1349",
@@ -255,10 +271,16 @@
   "outcome": null,
   "judgmentText": null,
   "opinionUrl": null,
-  "meritsBriefs": [],
+  "meritsBriefs": [
+   {
+    "date": "2026-11-13",
+    "kind": "Petitioner's brief",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-1349/432680/20261113141203671_25-1349%20ts.pdf"
+   }
+  ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-01349qp.pdf",
-  "docketJsonCreated": "11/13/2026"
+  "docketJsonCreated": "11/20/2026"
  },
  {
   "docket": "25-1408",
@@ -312,7 +334,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00159qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-170",
@@ -347,7 +369,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00170qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-183",
@@ -382,12 +404,12 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00183qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-238",
   "capitalCase": false,
-  "petitionerTitle": "Cutberto Viramontes, et al., Petitioners",
+  "petitionerTitle": "Christopher Khaya, et al., Petitioners",
   "respondentTitle": "Cook County, Illinois, et al.",
   "lowerCourt": "United States Court of Appeals for the Seventh Circuit",
   "granted": "2026-06-30",
@@ -417,7 +439,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00238qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-246",
@@ -452,7 +474,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00246qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-352",
@@ -487,7 +509,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00352qp.pdf",
-  "docketJsonCreated": "11/02/2026"
+  "docketJsonCreated": "11/17/2026"
  },
  {
   "docket": "25-417",
@@ -522,7 +544,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00417qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-459",
@@ -557,7 +579,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00459qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/18/2026"
  },
  {
   "docket": "25-498",
@@ -592,7 +614,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00498qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-5343",
@@ -637,7 +659,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-05343qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-566",
@@ -656,7 +678,7 @@
   "meritsBriefs": [],
   "filingsOn": "25-238",
   "qpUrl": "https://www.supremecourt.gov/qp/25-00566qp.pdf",
-  "docketJsonCreated": "11/05/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-579",
@@ -691,7 +713,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00579qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-581",
@@ -726,7 +748,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00581qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-5930",
@@ -771,7 +793,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-05930qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-6623",
@@ -806,7 +828,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-06623qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-7026",
@@ -825,7 +847,7 @@
   "meritsBriefs": [],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-07026qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-735",
@@ -860,7 +882,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00735qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-840",
@@ -886,11 +908,16 @@
     "date": "2026-10-21",
     "kind": "Respondent's brief",
     "url": "https://www.supremecourt.gov/DocketPDF/25/25-840/431251/20261030103650623_BrRespts_Corrected.pdf"
+   },
+   {
+    "date": "2026-11-18",
+    "kind": "Petitioner's reply brief",
+    "url": "https://www.supremecourt.gov/DocketPDF/25/25-840/433190/20261118161614052_IPEC%20SCOTUS%20Reply%2011.18.26.pdf"
    }
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00840qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-842",
@@ -925,7 +952,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00842qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-886",
@@ -985,7 +1012,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00965qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "25-966",
@@ -1020,7 +1047,7 @@
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/25-00966qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "26-104",
@@ -1039,7 +1066,7 @@
   "meritsBriefs": [],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/26-00104qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "26-12",
@@ -1058,7 +1085,7 @@
   "meritsBriefs": [],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/26-00012qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "26-204",
@@ -1077,7 +1104,7 @@
   "meritsBriefs": [],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/26-00204qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  },
  {
   "docket": "26-426",
@@ -1098,10 +1125,15 @@
     "date": "2026-10-23",
     "kind": "Petitioner's brief",
     "url": "https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf"
+   },
+   {
+    "date": "2026-11-16",
+    "kind": "Respondent's brief",
+    "url": "https://www.supremecourt.gov/DocketPDF/26/26-426/432892/20261116164637968_26-426%20Brief.pdf"
    }
   ],
   "filingsOn": null,
   "qpUrl": "https://www.supremecourt.gov/qp/26-00426qp.pdf",
-  "docketJsonCreated": "11/16/2026"
+  "docketJsonCreated": "11/23/2026"
  }
 ]

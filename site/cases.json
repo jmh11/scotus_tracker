@@ -4,7 +4,7 @@
  "repo": "https://github.com/jmh11/scotus_tracker",
  "newGrantCutoff": "2027-01-31",
  "grantedListAsOf": "2026-11-06",
- "checkedAt": "2026-11-16",
+ "checkedAt": "2026-11-23",
  "updatedAt": "2026-11-15",
  "cases": [
   {
@@ -360,10 +360,21 @@
     ]
    },
    "result": null,
-   "meritsBriefs": [],
+   "meritsBriefs": [
+    {
+     "date": "2026-11-16",
+     "kind": "Petitioner's brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1131/432899/20261116170130711_25-1131BriefForPetitioner.pdf"
+    }
+   ],
    "filingsOn": null,
    "briefingComplete": false,
-   "review": []
+   "review": [
+    {
+     "text": "Petitioner's brief filed Nov 16, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1131/432899/20261116170130711_25-1131BriefForPetitioner.pdf"
+    }
+   ]
   },
   {
    "docket": "25-1223",
@@ -416,11 +427,21 @@
      "date": "2026-09-16",
      "kind": "Petitioner's brief",
      "url": "https://www.supremecourt.gov/DocketPDF/25/25-1223/424570/20260916160100464_25-1223%20-%20Montoya%20Palacios%20v.%20Liggins%20-%20Brief%20for%20Petitioner.pdf"
+    },
+    {
+     "date": "2026-11-19",
+     "kind": "Respondent's brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1223/433357/20261119181014397_25-1223bsUnitedStates.pdf"
     }
    ],
    "filingsOn": null,
-   "briefingComplete": false,
-   "review": []
+   "briefingComplete": true,
+   "review": [
+    {
+     "text": "Respondent's brief filed Nov 19, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1223/433357/20261119181014397_25-1223bsUnitedStates.pdf"
+    }
+   ]
   },
   {
    "docket": "25-1311",
@@ -476,11 +497,21 @@
      "date": "2026-09-14",
      "kind": "Petitioner's brief",
      "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/424150/20260914154510009_2026-09-14%20No.%2025-1311%20Apple-Epic%20Merits%20Opening%20Brief.pdf"
+    },
+    {
+     "date": "2026-11-13",
+     "kind": "Respondent's brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/432659/20261119164224177_25-1311%20CorrectedRespBrf.pdf"
     }
    ],
    "filingsOn": null,
-   "briefingComplete": false,
-   "review": []
+   "briefingComplete": true,
+   "review": [
+    {
+     "text": "Respondent's brief filed Nov 13, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1311/432659/20261119164224177_25-1311%20CorrectedRespBrf.pdf"
+    }
+   ]
   },
   {
    "docket": "25-1343",
@@ -579,10 +610,21 @@
     ]
    },
    "result": null,
-   "meritsBriefs": [],
+   "meritsBriefs": [
+    {
+     "date": "2026-11-13",
+     "kind": "Petitioner's brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1349/432680/20261113141203671_25-1349%20ts.pdf"
+    }
+   ],
    "filingsOn": null,
    "briefingComplete": false,
-   "review": []
+   "review": [
+    {
+     "text": "Petitioner's brief filed Nov 13, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-1349/432680/20261113141203671_25-1349%20ts.pdf"
+    }
+   ]
   },
   {
    "docket": "25-1408",
@@ -1905,11 +1947,21 @@
      "date": "2026-10-21",
      "kind": "Respondent's brief",
      "url": "https://www.supremecourt.gov/DocketPDF/25/25-840/431251/20261030103650623_BrRespts_Corrected.pdf"
+    },
+    {
+     "date": "2026-11-18",
+     "kind": "Petitioner's reply brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-840/433190/20261118161614052_IPEC%20SCOTUS%20Reply%2011.18.26.pdf"
     }
    ],
    "filingsOn": null,
    "briefingComplete": true,
-   "review": []
+   "review": [
+    {
+     "text": "Petitioner's reply brief filed Nov 18, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-840/433190/20261118161614052_IPEC%20SCOTUS%20Reply%2011.18.26.pdf"
+    }
+   ]
   },
   {
    "docket": "25-842",
@@ -2333,14 +2385,23 @@
      "date": "2026-10-23",
      "kind": "Petitioner's brief",
      "url": "https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf"
+    },
+    {
+     "date": "2026-11-16",
+     "kind": "Respondent's brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/26/26-426/432892/20261116164637968_26-426%20Brief.pdf"
     }
    ],
    "filingsOn": null,
-   "briefingComplete": false,
+   "briefingComplete": true,
    "review": [
     {
      "text": "Petitioner's brief filed Oct 23, 2026",
      "url": "https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf"
+    },
+    {
+     "text": "Respondent's brief filed Nov 16, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/26/26-426/432892/20261116164637968_26-426%20Brief.pdf"
     }
    ]
   }
