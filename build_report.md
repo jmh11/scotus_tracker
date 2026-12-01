@@ -1,12 +1,16 @@
-# Build 2026-11-23
+# Build 2026-12-01
 
 ## Changes
-- No changes.
+- Crowther v. Board of Regents of the University System of Georgia was argued on Nov 30, 2026.
+- Wassily v. Blanche was argued on Nov 30, 2026.
 
 ## Needs your attention
 - 25-159: Argument transcript and audio posted; review it, then add it to data/review_seen.json.
+- 25-183: Argument transcript and audio posted; review it, then add it to data/review_seen.json.
+- 25-238: Petitioner's reply brief filed Nov 20, 2026; review it, then add it to data/review_seen.json.
 - 25-417: Argument transcript and audio posted; review it, then add it to data/review_seen.json.
 - 25-840: Petitioner's reply brief filed Nov 18, 2026; review it, then add it to data/review_seen.json.
+- 25-842: Argument transcript and audio posted; review it, then add it to data/review_seen.json.
 - 25-966: Argument transcript and audio posted; review it, then add it to data/review_seen.json.
 - 25-1017: Respondent's reply brief filed Nov 12, 2026; review it, then add it to data/review_seen.json.
 - 25-1017: Petitioner's reply brief filed Nov 12, 2026; review it, then add it to data/review_seen.json.

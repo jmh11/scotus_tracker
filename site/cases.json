@@ -4,8 +4,8 @@
  "repo": "https://github.com/jmh11/scotus_tracker",
  "newGrantCutoff": "2027-01-31",
  "grantedListAsOf": "2026-11-06",
- "checkedAt": "2026-11-23",
- "updatedAt": "2026-11-15",
+ "checkedAt": "2026-12-01",
+ "updatedAt": "2026-12-01",
  "cases": [
   {
    "docket": "24-1016",
@@ -833,16 +833,16 @@
    "lowerCourt": "11th Cir.",
    "lowerCourtFull": "United States Court of Appeals for the Eleventh Circuit",
    "granted": "2026-05-18",
-   "scheduled": "2026-11-30",
-   "argued": null,
+   "scheduled": null,
+   "argued": "2026-11-30",
    "reargued": false,
    "decided": null,
    "outcome": null,
    "opinionUrl": null,
    "qpUrl": "https://www.supremecourt.gov/qp/25-00183qp.pdf",
    "docketUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-183.html",
-   "transcriptUrl": null,
-   "audioUrl": null,
+   "transcriptUrl": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-183_n7ip.pdf",
+   "audioUrl": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-183",
    "consolidatedWith": [],
    "capitalCase": false,
    "addedOn": null,
@@ -892,7 +892,12 @@
    ],
    "filingsOn": null,
    "briefingComplete": true,
-   "review": []
+   "review": [
+    {
+     "text": "Argument transcript and audio posted",
+     "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-183_n7ip.pdf"
+    }
+   ]
   },
   {
    "docket": "25-238",
@@ -960,11 +965,21 @@
      "date": "2026-10-21",
      "kind": "Respondent's brief",
      "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/430811/20261027153149791_25-238%20-%2025-566%20-%20Corrected%20Brief.pdf"
+    },
+    {
+     "date": "2026-11-20",
+     "kind": "Petitioner's reply brief",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/433443/20261120143714665_25-238%2025-566%20Petr%20Reply.pdf"
     }
    ],
    "filingsOn": null,
    "briefingComplete": true,
-   "review": []
+   "review": [
+    {
+     "text": "Petitioner's reply brief filed Nov 20, 2026",
+     "url": "https://www.supremecourt.gov/DocketPDF/25/25-238/433443/20261120143714665_25-238%2025-566%20Petr%20Reply.pdf"
+    }
+   ]
   },
   {
    "docket": "25-246",
@@ -1969,16 +1984,16 @@
    "lowerCourt": "2nd Cir.",
    "lowerCourtFull": "United States Court of Appeals for the Second Circuit",
    "granted": "2026-06-29",
-   "scheduled": "2026-11-30",
-   "argued": null,
+   "scheduled": null,
+   "argued": "2026-11-30",
    "reargued": false,
    "decided": null,
    "outcome": null,
    "opinionUrl": null,
    "qpUrl": "https://www.supremecourt.gov/qp/25-00842qp.pdf",
    "docketUrl": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-842.html",
-   "transcriptUrl": null,
-   "audioUrl": null,
+   "transcriptUrl": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-842_6j37.pdf",
+   "audioUrl": "https://www.supremecourt.gov/oral_arguments/audio/2026/25-842",
    "consolidatedWith": [],
    "capitalCase": false,
    "addedOn": null,
@@ -2028,7 +2043,12 @@
    ],
    "filingsOn": null,
    "briefingComplete": true,
-   "review": []
+   "review": [
+    {
+     "text": "Argument transcript and audio posted",
+     "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-842_6j37.pdf"
+    }
+   ]
   },
   {
    "docket": "25-965",
@@ -2445,14 +2465,6 @@
  ],
  "changelog": [
   {
-   "date": "2026-11-07",
-   "text": "Case write-ups added or updated for Beaird v. United States."
-  },
-  {
-   "date": "2026-11-07",
-   "text": "Case write-ups added or updated for Beaird v. United States."
-  },
-  {
    "date": "2026-11-08",
    "text": "Case write-ups added or updated for RiseandShine Corp. v. PepsiCo, Inc., Maxwell v. Dinis."
   },
@@ -2543,6 +2555,14 @@
   {
    "date": "2026-11-15",
    "text": "Case write-ups added or updated for Anderson v. Intel Corp. Investment Policy Committee."
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Crowther v. Board of Regents of the University System of Georgia was argued on Nov 30, 2026."
+  },
+  {
+   "date": "2026-12-01",
+   "text": "Wassily v. Blanche was argued on Nov 30, 2026."
   }
  ]
 }
